@@ -68,6 +68,6 @@ export function applyResolvedTheme(resolved: PortfolioThemeResolved) {
 }
 
 /** Alterna tema manual (sai do automático) */
-export function toggleManualTheme(resolved: PortfolioThemeResolved): PortfolioThemeMode {
+export function toggleManualTheme(resolved: PortfolioThemeResolved): PortfolioThemeResolved {
   return resolved === 'dark' ? 'light' : 'dark'
 }
